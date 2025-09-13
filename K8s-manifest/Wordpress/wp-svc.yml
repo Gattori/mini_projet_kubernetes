@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: wp-svc
+  labels:
+    app: wordpress
+    tier: frontend
+spec:               # ✅ Tout ce qui concerne le comportement du service va sous spec
+  type: NodePort
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+      nodePort: 30001
+  selector:
+    app: wordpress
+    tier: frontend

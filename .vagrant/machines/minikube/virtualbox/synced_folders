@@ -1,0 +1,1 @@
+{"virtualbox":{"/home/vagrant/K8s-manifest":{"guestpath":"/home/vagrant/K8s-manifest","hostpath":"C:/CoursDevops/depotGit/mini_projet_kubernetes/K8s-manifest","disabled":false,"__vagrantfile":true},"/vagrant":{"guestpath":"/vagrant","hostpath":"C:/CoursDevops/depotGit/mini_projet_kubernetes","disabled":false,"__vagrantfile":true}}}
